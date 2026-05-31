@@ -1,0 +1,47 @@
+{
+  "assetSet": "high-quality-building-reference",
+  "status": "reference-only",
+  "purpose": "Real downloaded GLB candidates for building, power/industrial, tower, and solar categories. Use to judge whether sourced/professional models are close enough to the car-quality target.",
+  "targetEngines": [
+    "Three.js",
+    "Babylon.js"
+  ],
+  "assets": [
+    {
+      "id": "reference/brick-office-building",
+      "category": "office-building",
+      "file": "glb/reference/brick-apartment-modular-building.glb",
+      "sourcePage": "https://www.getglb.com/architecture/brick-office-building/",
+      "downloadUrl": "https://www.get3dmodels.com/download/brick_apartment_modular_building_test_by_get3dmodels.glb",
+      "licenseNote": "Page says CC Attribution, but GLB metadata says CC-BY-NC-4.0. Treat as reference-only until licensing is clarified.",
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "reference/industrial-factory-complex",
+      "category": "power-station-industrial",
+      "file": "glb/reference/shadow-oil-field.glb",
+      "sourcePage": "https://www.getglb.com/architecture/industrial-factory-complex/",
+      "downloadUrl": "https://www.get3dmodels.com/download/shadow_oil_field_by_get3dmodels.glb",
+      "licenseNote": "Page says CC Attribution and GLB metadata says CC-BY-4.0.",
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "reference/transmission-tower",
+      "category": "tower-grid-infrastructure",
+      "file": "glb/reference/radio-tower.glb",
+      "sourcePage": "https://www.getglb.com/architecture/transmission-tower-model/",
+      "downloadUrl": "https://www.get3dmodels.com/download/Radio-tower_3_by_get3dmodels.glb",
+      "licenseNote": "Page says CC Attribution; GLB metadata does not embed detailed license data.",
+      "status": "downloaded-reference"
+    },
+    {
+      "id": "reference/solar-panel-array",
+      "category": "solar-infrastructure",
+      "file": "glb/reference/solar-panel-array.glb",
+      "sourcePage": "https://www.getglb.com/tools-and-gadgets/solar-panel-array/",
+      "downloadUrl": "https://www.get3dmodels.com/download/Solar-battery_by_get3dmodels.glb",
+      "licenseNote": "Page says CC Attribution; GLB metadata does not embed detailed license data.",
+      "status": "downloaded-reference"
+    }
+  ]
+}

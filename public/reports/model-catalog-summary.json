@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-05-31T04:44:07.545Z",
+  "modelCount": 133,
+  "categories": [
+    "agent / operations",
+    "building / control",
+    "grid / storage",
+    "interior",
+    "model",
+    "power / industrial",
+    "prop / environment",
+    "solar",
+    "world / map"
+  ],
+  "invalidCount": 2
+}

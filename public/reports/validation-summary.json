@@ -1,0 +1,146 @@
+{
+  "checkedAt": "2026-05-29T15:21:57.810Z",
+  "result": "pass",
+  "set": "high-quality-building-reference",
+  "status": "reference-only",
+  "assetCount": 4,
+  "notes": [
+    "All downloaded references validate as GLB 2.0.",
+    "These are quality/reference candidates, not final product assets.",
+    "License checks must be resolved before commercial shipping."
+  ],
+  "assets": [
+    {
+      "id": "reference/brick-office-building",
+      "category": "office-building",
+      "file": "glb/reference/brick-apartment-modular-building.glb",
+      "sourcePage": "https://www.getglb.com/architecture/brick-office-building/",
+      "licenseNote": "Page says CC Attribution, but GLB metadata says CC-BY-NC-4.0. Treat as reference-only until licensing is clarified.",
+      "sizeBytes": 9763924,
+      "nodes": 7,
+      "meshes": 3,
+      "materials": 3,
+      "vertices": 25483,
+      "trianglesEstimated": 17708,
+      "bounds": {
+        "min": [
+          -542.7918701171875,
+          -1106.04248046875,
+          -310.60919189453125
+        ],
+        "max": [
+          542.791748046875,
+          1017.5407104492188,
+          2118.51953125
+        ]
+      },
+      "assetMetadata": {
+        "extras": {
+          "author": "Renafox (https://sketchfab.com/kryik1023)",
+          "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
+          "source": "https://sketchfab.com/3d-models/brick-apartment-modular-building-test-8aa6e1b1396e4d41bc9e43aea9828a39",
+          "title": "Brick Apartment (Modular Building Test)"
+        },
+        "generator": "Sketchfab-12.68.0",
+        "version": "2.0"
+      },
+      "warnings": []
+    },
+    {
+      "id": "reference/industrial-factory-complex",
+      "category": "power-station-industrial",
+      "file": "glb/reference/shadow-oil-field.glb",
+      "sourcePage": "https://www.getglb.com/architecture/industrial-factory-complex/",
+      "licenseNote": "Page says CC Attribution and GLB metadata says CC-BY-4.0.",
+      "sizeBytes": 239220,
+      "nodes": 6,
+      "meshes": 1,
+      "materials": 1,
+      "vertices": 5921,
+      "trianglesEstimated": 3904,
+      "bounds": {
+        "min": [
+          -462.4745788574219,
+          -417.6392822265625,
+          91.1822280883789
+        ],
+        "max": [
+          513.2329711914062,
+          -136.66017150878906,
+          383.94940185546875
+        ]
+      },
+      "assetMetadata": {
+        "extras": {
+          "author": "Renafox (https://sketchfab.com/kryik1023)",
+          "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+          "source": "https://sketchfab.com/3d-models/shadow-oil-field-551825dc577d4571b9ecfa5c66cf2d13",
+          "title": "Shadow Oil Field"
+        },
+        "generator": "Sketchfab-12.67.0",
+        "version": "2.0"
+      },
+      "warnings": []
+    },
+    {
+      "id": "reference/transmission-tower",
+      "category": "tower-grid-infrastructure",
+      "file": "glb/reference/radio-tower.glb",
+      "sourcePage": "https://www.getglb.com/architecture/transmission-tower-model/",
+      "licenseNote": "Page says CC Attribution; GLB metadata does not embed detailed license data.",
+      "sizeBytes": 172428,
+      "nodes": 2,
+      "meshes": 2,
+      "materials": 2,
+      "vertices": 4890,
+      "trianglesEstimated": 2172,
+      "bounds": {
+        "min": [
+          1042.0301513671875,
+          -25.546600341796875,
+          -4779.47802734375
+        ],
+        "max": [
+          5073.259765625,
+          14117.7734375,
+          -419.4823913574219
+        ]
+      },
+      "assetMetadata": {
+        "generator": "obj2gltf",
+        "version": "2.0"
+      },
+      "warnings": []
+    },
+    {
+      "id": "reference/solar-panel-array",
+      "category": "solar-infrastructure",
+      "file": "glb/reference/solar-panel-array.glb",
+      "sourcePage": "https://www.getglb.com/tools-and-gadgets/solar-panel-array/",
+      "licenseNote": "Page says CC Attribution; GLB metadata does not embed detailed license data.",
+      "sizeBytes": 117864,
+      "nodes": 1,
+      "meshes": 1,
+      "materials": 1,
+      "vertices": 2456,
+      "trianglesEstimated": 1646,
+      "bounds": {
+        "min": [
+          -314.43524169921875,
+          -12.253931045532227,
+          -970
+        ],
+        "max": [
+          282.6957702636719,
+          627.8887939453125,
+          -430
+        ]
+      },
+      "assetMetadata": {
+        "generator": "obj2gltf",
+        "version": "2.0"
+      },
+      "warnings": []
+    }
+  ]
+}
