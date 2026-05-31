@@ -2,6 +2,8 @@
 
 Open-source reference viewer for higher-quality 3D building and environment assets.
 
+Demo: `https://high-quality-building-reference.vercel.app`
+
 This repository is another public Codex 5.5 experiment. It packages a small web app for browsing selected reference models and sharing the results openly so other people can inspect, learn from, and reuse the work.
 
 ## What This Repo Contains
